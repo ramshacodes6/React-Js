@@ -8,7 +8,7 @@ function Home() {
             <div>
                 <h1>Hi I am Ramsha</h1>
                 <p>Welcome to my website! I am learning React and web development.</p>
-                <Btn/>
+                <Btn  value="Read More"/>
             </div>
           
             <section className="productSection">
@@ -23,7 +23,7 @@ function Home() {
                     <ProductCard/>
                     <ProductCard/>
                     <ProductCard/>
-                     <img src={productImage} alt="Product" />
+                     {/* <img src={productImage} alt="Product" /> */}
                      
 
                     {/* <div className="productItems">
@@ -61,8 +61,8 @@ function ProductCard(){
                         <img src="./Images/1.png" alt="Product" />
                         <h3>Casual Sneakers</h3>
                         <p>₹1999</p>
-                        <button className="cart-btn">Add To Cart</button>
-                          <Btn/>
+                        {/* <button className="cart-btn">Add To Cart</button> */}
+                          <Btn value={"Add to Cart"}  color="Blue"/>
     </div>
     )
 }

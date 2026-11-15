@@ -1,9 +1,10 @@
 import React from 'react'
 
-function Btn() {
+function Btn(props) {
+  
   return (
    <button>
-        Read More
+        {props.value}
 
 
    </button>
