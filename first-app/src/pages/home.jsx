@@ -17,12 +17,17 @@ function Home() {
                 
             
                 <div className="ProductMid">
+                    <ProductCard />
+                    {
+                        product*map((obj,index)=>
+                            <ProductCard/>
+                        )
+                    }
+                    {/* <ProductCard/>
                     <ProductCard/>
                     <ProductCard/>
                     <ProductCard/>
-                    <ProductCard/>
-                    <ProductCard/>
-                    <ProductCard/>
+                    <ProductCard/> */}
                      {/* <img src={productImage} alt="Product" /> */}
                      
 
@@ -55,7 +60,7 @@ function Home() {
 
 export default Home;
 
-function ProductCard(){
+function ProductCard(img,title,price){
     return(
     <div className="productItems">
                         <img src="./Images/1.png" alt="Product" />
