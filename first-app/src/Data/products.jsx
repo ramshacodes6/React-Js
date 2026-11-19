@@ -1,4 +1,4 @@
- export let Product = [
+ export const Product = [
     [
     {
       "id": 1,
@@ -362,4 +362,5 @@
       ],
       "thumbnail": "https://cdn.dummyjson.com/product-images/fragrances/calvin-klein-ck-one/thumbnail.webp"
     }
-]]
+]
+ ]

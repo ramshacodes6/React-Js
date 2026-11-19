@@ -5,8 +5,6 @@ function Btn(props) {
   return (
    <button>
         {props.value}
-
-
    </button>
   )
 }

@@ -1,37 +1,35 @@
-import productImage from '../assets/Images/5.png';
-import Btn from '../common/btn.jsx';
-
+// import productImage from "../assets/Images/5.png";
+import Btn from "../common/btn.jsx";
+import { Product } from "../Data/products.jsx";
 
 function Home() {
-    return (
-        <>
-            <div>
-                <h1>Hi I am Ramsha</h1>
-                <p>Welcome to my website! I am learning React and web development.</p>
-                <Btn  value="Read More"/>
-            </div>
+  console.log(Product);
+  return (
+    <>
+      <div>
+        <h1>Hi I am Ramsha</h1>
+        <p>Welcome to my website! I am learning React and web development.</p>
+        <Btn value="Read More" />
+      </div>
+
+      <section className="productSection">
+        <h2>Our Products</h2>
+
+        <div className="ProductMid">
+          {Product[0].map((obj, index) => (
+            <ProductCard data={obj}  key={obj.id} />
+          ))}
+
+
           
-            <section className="productSection">
-               
-                <h2>Our Products</h2>
-                
-            
-                <div className="ProductMid">
-                    <ProductCard />
-                    {
-                        product*map((obj,index)=>
-                            <ProductCard/>
-                        )
-                    }
-                    {/* <ProductCard/>
+          {/* <ProductCard/>
                     <ProductCard/>
                     <ProductCard/>
                     <ProductCard/>
                     <ProductCard/> */}
-                     {/* <img src={productImage} alt="Product" /> */}
-                     
+          {/* <img src={productImage} alt="Product" /> */}
 
-                    {/* <div className="productItems">
+          {/* <div className="productItems">
                         <img src="./Images/2.png" alt="Product" />
                         <h3>Women's Floral Dress</h3>
                         <p>₹4299</p>
@@ -52,23 +50,35 @@ function Home() {
                         <p>₹1799</p>
                         <button className="cart-btn">Add To Cart</button>
                     </div> */}
-                </div>
-            </section>
-        </>
-    );
+        </div>
+      </section>
+    </>
+  );
 }
 
 export default Home;
 
-function ProductCard(img,title,price){
-    return(
-    <div className="productItems">
-                        <img src="./Images/1.png" alt="Product" />
-                        <h3>Casual Sneakers</h3>
-                        <p>₹1999</p>
-                        {/* <button className="cart-btn">Add To Cart</button> */}
-                          <Btn value={"Add to Cart"}  color="Blue"/>
-    </div>
-    )
-}
+// function ProductCard({data}) {
 
+//   return (
+//     <div className="productItems">
+//       <img src={data.thumbnail} alt="Product image" />
+//       <h3>{data.title}</h3>
+//       <p>{data.price}</p>
+//       {/* <button className="cart-btn">Add To Cart</button> */}
+//       <Btn value={"Add to Cart"} color="Blue" />
+//     </div>
+//   );
+// }
+
+
+function ProductCard({ data }) {
+  return (
+    <div className="productItems">
+      <img src={data.thumbnail} alt="Product image" />
+      <h3>{data.title}</h3>
+      <p>₹{data.price}</p>
+      <Btn value="Add to Cart" color="Blue" />
+    </div>
+  );
+}
