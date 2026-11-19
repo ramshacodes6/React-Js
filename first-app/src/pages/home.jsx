@@ -17,7 +17,7 @@ function Home() {
 
         <div className="ProductMid">
           {Product[0].map((obj, index) => (
-            <ProductCard data={obj}  key={obj.id} />
+            <ProductCard data={obj}  key={index} />
           ))}
 
 
