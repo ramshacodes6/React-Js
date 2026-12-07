@@ -8,10 +8,13 @@ import Counter from './Components/Counter'
 import Changename from './Components/changeName'
 
 import Footer from './Components/footer'
+import ToggleText from './Components/ToggleText'
 
 function App() {
   return (
     <>
+
+    <ToggleText />
       <Welcome name = "Ramsha " />
 
       <Navbar />

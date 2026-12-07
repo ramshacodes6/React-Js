@@ -11,9 +11,9 @@ function Changename () {
                 <h2>Name - {name}</h2>
                 <h3>Age - {age} </h3>
 
-                <button onClick={ ()=> setName("Faris")}>Change Name </button>
+                <button className="Btn" onClick={ ()=> setName("Faris")}>Change Name </button>
 
-                <button onClick={ ()=> setAge(age+1)}>Increase Age </button>
+                <button className="Btn" onClick={ ()=> setAge(age+1)}>Increase Age </button>
             </>
         );
 
