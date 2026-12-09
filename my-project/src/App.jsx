@@ -10,7 +10,8 @@ import Changename from './Components/changeName'
 import Footer from './Components/footer'
 import ToggleText from './Components/ToggleText'
 import ShowHidePassword from './Components/ShowHidePassword'
-import ToggleText2 from './Components/ToggleText'
+import ToggleText2 from './Components/ToggleText2'
+import LikeButton from './Components/LikeButton'
 
 
 function App() {
@@ -21,7 +22,7 @@ function App() {
       <Welcome name = "Ramsha " />
 
       <ToggleText2 />
-
+      <LikeButton />
       <Navbar />
       <ShowHidePassword />
       <Home />
