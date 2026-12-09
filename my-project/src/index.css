@@ -121,3 +121,33 @@ code {
   
 
 }
+
+.password{
+  padding:10px;
+  border: 2px solid black;
+  border-radius: 8px;
+  outline: none;
+  font-size:18px;
+  margin-right: 10px;
+}
+.showBtn{
+  padding: 10px 20px;
+  background-color: rgb(17, 158, 193);
+  color:white;
+  border:none;
+  border-radius: 10px;
+  cursor: pointer;
+  margin-right: 15px;
+  font-weight: 700;
+
+}
+.hideBtn{
+  padding: 10px 20px;
+  font-weight: 700;
+    background-color: rgb(17, 158, 193);
+  color:white;
+  border:none;
+  border-radius: 10px;
+  cursor: pointer;
+
+}
