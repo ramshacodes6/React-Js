@@ -1,16 +1,13 @@
 import React, { useState } from 'react'
 
 function ShowHidePassword() {
- const [show, setShow] = useState(false);
-
+ const [show, setShow] = useState(false); 
  function Show (){
     setShow (true)
  }
-
  function Hide (){
     setShow (false)
  }
-
   return (
     <div>
         <h2>Show Hide Password</h2>
