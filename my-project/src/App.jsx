@@ -12,24 +12,20 @@ import ToggleText from './Components/ToggleText'
 import ShowHidePassword from './Components/ShowHidePassword'
 import ToggleText2 from './Components/ToggleText2'
 import LikeButton from './Components/LikeButton'
+import InputExample from './Components/InputExample'
 
 
 function App() {
   return (
     <>
-
-    
       <Welcome name = "Ramsha " />
-
       <ToggleText2 />
       <LikeButton />
       <Navbar />
       <ShowHidePassword />
       <Home />
-      <br></br>
-
       <Counter />
-
+      <InputExample />
       <Student 
             name = "Aaliya"
               age = {19}
@@ -42,9 +38,8 @@ function App() {
         course="MCA"
         Id={48}
       /> */}
-
         <ToggleText />
-         <Changename />
+        <Changename />
       <Footer />
 
      
