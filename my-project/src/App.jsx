@@ -13,12 +13,15 @@ import ShowHidePassword from './Components/ShowHidePassword'
 import ToggleText2 from './Components/ToggleText2'
 import LikeButton from './Components/LikeButton'
 import InputExample from './Components/InputExample'
+import Useeffect from './Components/useeffect'
 
 
 function App() {
   return (
     <>
       <Welcome name = "Ramsha " />
+            <Useeffect />
+
       <ToggleText2 />
       <LikeButton />
       <Navbar />
