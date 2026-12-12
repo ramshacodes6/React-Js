@@ -14,6 +14,7 @@ import ToggleText2 from './Components/ToggleText2'
 import LikeButton from './Components/LikeButton'
 import InputExample from './Components/InputExample'
 import Useeffect from './Components/useeffect'
+import Timer from './Components/timer'
 
 
 function App() {
@@ -21,6 +22,7 @@ function App() {
     <>
       <Welcome name = "Ramsha " />
             <Useeffect />
+            <Timer />
 
       <ToggleText2 />
       <LikeButton />
