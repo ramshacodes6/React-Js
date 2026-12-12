@@ -15,6 +15,7 @@ import LikeButton from './Components/LikeButton'
 import InputExample from './Components/InputExample'
 import Useeffect from './Components/useeffect'
 import Timer from './Components/timer'
+import WindowWidthTracker from './Components/WindowWidthtracker'
 
 
 function App() {
@@ -23,7 +24,7 @@ function App() {
       <Welcome name = "Ramsha " />
             <Useeffect />
             <Timer />
-
+<WindowWidthTracker />
       <ToggleText2 />
       <LikeButton />
       <Navbar />
