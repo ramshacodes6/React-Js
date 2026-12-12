@@ -1,16 +1,26 @@
-import { useEffect, useState } from "react";
-import React from 'react'
 
-function WindowWidthTracker() {
-    const [width , setWidth ] = useState(window.innerWidth)
-    
+import { useState, useEffect } from "react";
+
+function WindowSizeTracker() {
+
+  const [width, setWidth] = useState(window.innerWidth);
+
+  useEffect(() => {
+
+    const handleResize = () => {
+      setWidth(window.innerWidth);
+    };
+
+    window.addEventListener("resize", handleResize);
+
+  }, []);
 
   return (
     <div>
-<h4>Window Size Tracker</h4>
-<p>current Width - {width}px</p>
+      <h2>Window Width Tracker</h2>
+      <p>Current Width: {width}px</p>
     </div>
-  )
+  );
 }
 
-export default WindowWidthTracker
+export default WindowSizeTracker;
