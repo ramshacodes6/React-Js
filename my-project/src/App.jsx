@@ -16,6 +16,7 @@ import InputExample from './Components/InputExample'
 import Useeffect from './Components/useeffect'
 import Timer from './Components/timer'
 import WindowWidthTracker from './Components/WindowWidthtracker'
+import EventHandle from './Components/EventHandle'
 
 
 function App() {
@@ -27,6 +28,7 @@ function App() {
 <WindowWidthTracker />
       <ToggleText2 />
       <LikeButton />
+      <EventHandle />
       <Navbar />
       <ShowHidePassword />
       <Home />
