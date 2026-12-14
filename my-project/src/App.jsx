@@ -17,11 +17,15 @@ import Useeffect from './Components/useeffect'
 import Timer from './Components/timer'
 import WindowWidthTracker from './Components/WindowWidthtracker'
 import EventHandle from './Components/EventHandle'
+import { BrowserRouter } from 'react-router'
+import Home1 from './Components/Pagess/home1'
 
 
 function App() {
   return (
     <>
+    <BrowserRouter>
+    <Home1 />
       <Welcome name = "Ramsha " />
             <Useeffect />
             <Timer />
@@ -50,7 +54,7 @@ function App() {
         <Changename />
       <Footer />
 
-     
+     </BrowserRouter>
     </>
   )
 }
