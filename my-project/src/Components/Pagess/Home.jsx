@@ -1,4 +1,4 @@
-import React from 'react'
+import {React} from 'react'
 import Changename from '../changeName';
 import Counter from '../Counter';
 import EventHandle from '../EventHandle';
@@ -14,26 +14,29 @@ import ToggleText2 from '../ToggleText2';
 import UseEffect from '../useeffect';
 import WindowSizeTracker from '../WindowWidthtracker';
 import Welcome from '../welcome';
+import Footer from '../footer';
 
 function Home() {
   return(
     <>
     <h1>Welcome to Home Page</h1>
-    <Navbar />
+    
     <Welcome />
-    <Changename />
     <Counter />
+    <WindowSizeTracker />
     <EventHandle />
+    <ShowHidePassword />
     <Home1 />
     <InputExample />
     <LikeButton />
-    <ShowHidePassword />
-    <Student />
     <Timer />
+    <Student />
     <ToggleText />
     <ToggleText2 />
     <UseEffect />
-    <WindowSizeTracker />
+    <Changename />
+    
+    
 
     </>
   ) 

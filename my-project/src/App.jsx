@@ -28,13 +28,13 @@ function App() {
   return (
     <>
     <BrowserRouter>
+    <Navbar />
       <Routes>
         <Route path="/Home" element={<Home />} />
         <Route path="/Contact" element={<Contact />} />
         <Route path="/About" element={<About />} />
       </Routes>
     
-      
       <Footer />
 
      </BrowserRouter>
