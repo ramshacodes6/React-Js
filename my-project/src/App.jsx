@@ -1,7 +1,8 @@
 import React from 'react'
+import { BrowserRouter, Route, Routes } from 'react-router'
 import Navbar from './Components/navbar' 
 
-import Home from './Components/home'
+import Home1 from './Components/home1'
 import Welcome from './Components/welcome'
 import Student from './Components/Student'
 import Counter from './Components/Counter'
@@ -14,44 +15,26 @@ import ToggleText2 from './Components/ToggleText2'
 import LikeButton from './Components/LikeButton'
 import InputExample from './Components/InputExample'
 import Useeffect from './Components/useeffect'
-import Timer from './Components/timer'
+import Timer from './Components/Timer'
 import WindowWidthTracker from './Components/WindowWidthtracker'
 import EventHandle from './Components/EventHandle'
-import { BrowserRouter } from 'react-router'
-import Home1 from './Components/Pagess/home1'
+
+import Home from './Components/Pagess/Home'
+import Contact from './Components/Pagess/Home'
+import About from './Components/Pagess/about'
 
 
 function App() {
   return (
     <>
     <BrowserRouter>
-    <Home1 />
-      <Welcome name = "Ramsha " />
-            <Useeffect />
-            <Timer />
-<WindowWidthTracker />
-      <ToggleText2 />
-      <LikeButton />
-      <EventHandle />
-      <Navbar />
-      <ShowHidePassword />
-      <Home />
-      <Counter />
-      <InputExample />
-      <Student 
-            name = "Aaliya"
-              age = {19}
-              course = "BCA"
-              Id = {45}
-       />
-       {/* <Student
-        name="Ayesha"
-        age={21}
-        course="MCA"
-        Id={48}
-      /> */}
-        <ToggleText />
-        <Changename />
+      <Routes>
+        <Route path="/Home" element={<Home />} />
+        <Route path="/Contact" element={<Contact />} />
+        <Route path="/About" element={<About />} />
+      </Routes>
+    
+      
       <Footer />
 
      </BrowserRouter>
