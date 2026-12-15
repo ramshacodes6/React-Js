@@ -1,11 +1,11 @@
-import {React} from 'react'
+import React from 'react'
 import Changename from '../changeName';
 import Counter from '../Counter';
 import EventHandle from '../EventHandle';
 import Home1 from '../home1';
 import InputExample from '../InputExample';
 import LikeButton from '../LikeButton';
-import Navbar from '../navbar';
+
 import ShowHidePassword from '../ShowHidePassword';
 import Student from '../Student';
 import Timer from '../Timer';
@@ -14,7 +14,7 @@ import ToggleText2 from '../ToggleText2';
 import UseEffect from '../useeffect';
 import WindowSizeTracker from '../WindowWidthtracker';
 import Welcome from '../welcome';
-import Footer from '../footer';
+
 
 function Home() {
   return(
@@ -36,14 +36,10 @@ function Home() {
     <UseEffect />
     <Changename />
     
-    
 
     </>
   ) 
 
-
-
-  
 }
 
 export default Home;

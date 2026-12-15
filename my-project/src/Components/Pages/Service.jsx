@@ -1,7 +1,7 @@
 import React from 'react'
 
-function Services() {
+function Service() {
   return <h1>Our Services</h1>;
 }
 
-export default Services;
+export default Service;

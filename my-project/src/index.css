@@ -151,3 +151,16 @@ code {
   cursor: pointer;
 
 }
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  background: white;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+.nav-links li {
+  color: #333;
+  font-size: 17px;
+  cursor: pointer;
+}
