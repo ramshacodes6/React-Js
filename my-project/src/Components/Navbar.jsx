@@ -1,16 +1,14 @@
-
-
 import React from 'react'
+import { Link } from 'react-router-dom'
 
 function Navbar() {
   return (
-    <div className='navbar'>
-
+    <div className="navbar">
       <ul className="nav-links">
-        <li>Home</li>
-        <li>About Us</li>
-        <li>Services</li>
-        <li>Contact</li>
+        <li><Link to="/">Home</Link></li>
+        <li><Link to="/About">About Us</Link></li>
+        <li><Link to="/Service">Services</Link></li>
+        <li><Link to="/Contact">Contact</Link></li>
       </ul>
     </div>
   )
