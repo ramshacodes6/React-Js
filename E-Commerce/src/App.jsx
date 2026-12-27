@@ -11,15 +11,16 @@ function App() {
     <div>
     
       <Navbar />
-      <BrowserRouter>
+      
       <Routes>
         <Route path="/" element = {<HomePage />} />
         <Route path="/shop" element = {<Shop />} />
         <Route path="/contact" element = {<Contact />} />
         <Route path="/about" element = {<AboutUs />} />
+        {/* <Route path="/cart" element = {<Cart />} /> */}
+        {/* <Route path="/login" element = {<Login />} /> */}
       </Routes>
-      </BrowserRouter>
-     
+    
       
 
 
